@@ -6,7 +6,7 @@ The app dynamically loads questions from an external API, includes a countdown t
 ---
 
 ## Live Demo
- [🔗 Live Demo]  (https://asmaamohamed2000.github.io/quiz-app/)
+ [🔗 Live Demo](https://asmaamohamed2000.github.io/quiz-app/)
 
 ---
 
